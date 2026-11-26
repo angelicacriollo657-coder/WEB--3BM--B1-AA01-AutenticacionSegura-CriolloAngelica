@@ -1,0 +1,97 @@
+﻿@model IEnumerable<Autenticacion3capasBM.ViewModels.UsuarioAdminViewModel>
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+
+@{
+    ViewData["Title"] = "Administración de Usuarios";
+}
+
+<link rel="stylesheet" href="~/css/usuarios.css" asp-append-version="true" />
+
+<div class="usuarios-wrapper">
+    <div class="usuarios-card">
+        <h2 class="usuarios-titulo text-center">ADMINISTRACIÓN DE USUARIOS</h2>
+
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger">
+                @TempData["Error"]
+            </div>
+        }
+
+        @if (TempData["Ok"] != null)
+        {
+            <div class="alert alert-success">
+                @TempData["Ok"]
+            </div>
+        }
+
+        <div class="table-responsive">
+            <table class="table usuarios-table align-middle">
+                <thead>
+                    <tr>
+                        <th>Usuario</th>
+                        <th>Correo</th>
+                        <th>Rol</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var usuario in Model)
+                    {
+                        <tr>
+                            <td>@usuario.Nombre</td>
+                            <td>@usuario.Correo</td>
+                            <td>@usuario.Rol</td>
+                            <td>
+                                @if (usuario.Bloqueado)
+                                {
+                                    <span class="badge bg-danger">Bloqueado</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-success">Activo</span>
+                                }
+                            </td>
+                            <td>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <form asp-action="CambiarRol" method="post" class="d-inline">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="id" value="@usuario.Id" />
+                                        <button type="submit" class="btn btn-sm btn-cambiar">
+                                            Cambiar Rol
+                                        </button>
+                                    </form>
+
+                                    @if (usuario.Bloqueado)
+                                    {
+                                        <form asp-action="Desbloquear" method="post" class="d-inline">
+                                            @Html.AntiForgeryToken()
+                                            <input type="hidden" name="id" value="@usuario.Id" />
+                                            <button type="submit" class="btn btn-sm btn-desbloquear">
+                                                Desbloquear
+                                            </button>
+                                        </form>
+                                    }
+                                    else
+                                    {
+                                        <form asp-action="Bloquear" method="post" class="d-inline">
+                                            @Html.AntiForgeryToken()
+                                            <input type="hidden" name="id" value="@usuario.Id" />
+                                            <button type="submit" class="btn btn-sm btn-danger"
+                                                    onclick="return confirm('¿Seguro que deseas bloquear a @usuario.Nombre?');">
+                                                Bloquear
+                                            </button>
+                                        </form>
+                                    }
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

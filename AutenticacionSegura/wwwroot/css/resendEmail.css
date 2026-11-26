@@ -1,0 +1,98 @@
+﻿body {
+    background-color: #C3CED9;
+    color: #253341;
+}
+
+/* Encabezado y footer */
+header .navbar,
+footer.footer {
+    background-color: #253341 !important;
+    color: #ffffff !important;
+    border-color: #253341 !important;
+}
+
+header .navbar .navbar-brand,
+header .navbar .nav-link,
+footer.footer,
+footer.footer a {
+    color: #ffffff !important;
+}
+
+header .navbar .nav-link:hover,
+footer.footer a:hover {
+     color: #95b1aa !important;
+}
+
+/* Contenedor para centrar la tarjeta */
+.login-wrapper {
+    min-height: calc(100vh - 150px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+}
+
+/* Tarjeta */
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 0 28px rgb(33, 40, 156, 0.90);
+}
+
+.login-card h1,
+.login-card h2,
+.login-card .form-check-label {
+    color: #000000;
+}
+
+.login-card h1 {
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.login-card h2 {
+    font-size: 1.15rem;
+    font-weight: 500;
+}
+
+.login-card hr {
+    border-color: rgba(0, 0, 0, 0.15);
+}
+
+.login-card .form-floating > label {
+    color: #253341;
+}
+
+/* Botón */
+.btn-login {
+    background-color: #253341 !important;
+    border-color: #253341 !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-login:hover,
+.btn-login:focus {
+    background-color: #88a9a0 !important;
+    border-color: #88a9a0 !important;
+    color: #000000 !important;
+}
+
+/* Enlaces inferiores */
+.login-links {
+    text-align: center;
+}
+
+.login-links a {
+    olor: #255b8b;
+    text-decoration: underline;
+}
+
+.login-links a:hover {
+    color: #1d2687;
+}

@@ -1,0 +1,114 @@
+﻿body {
+    background-color: #C3CED9;
+    color: #253341;
+}
+
+/* Encabezado y footer*/
+header .navbar,
+footer.footer {
+    background-color: #253341 !important;
+    color: #ffffff !important;
+    border-color: #253341 !important;
+}
+
+header .navbar .navbar-brand,
+header .navbar .nav-link,
+footer.footer,
+footer.footer a {
+    color: #ffffff !important;
+}
+
+header .navbar .nav-link:hover,
+footer.footer a:hover {
+    color: #95b1aa !important;
+}
+
+/* Contenedor exterior centrado */
+.usuarios-wrapper {
+    min-height: calc(100vh - 150px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+}
+
+.usuarios-card {
+    width: 100%;
+    max-width: 1100px;
+    background-color: #ffffff;
+    color: #253341;
+    border-radius: 16px;
+    padding: 2.25rem;
+    box-shadow: 0 12px 28px rgba(37, 51, 65, 0.22);
+}
+
+.usuarios-titulo {
+    color: #253341;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 1.75rem;
+}
+
+/* Tabla */
+.usuarios-table {
+    margin-bottom: 0;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(37, 51, 65, 0.08);
+}
+
+.usuarios-table thead th {
+    background-color: #253341 !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 0.95rem 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.usuarios-table tbody td {
+    background-color: #ffffff;
+    color: #253341;
+    border-color: #e2e8ee;
+    padding: 0.9rem 1rem;
+    vertical-align: middle;
+}
+
+.usuarios-table tbody tr:hover td {
+    background-color: #f4f7fa;
+}
+
+/*botones*/
+.btn-cambiar {
+    background-color: #255b8b !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.btn-cambiar:hover {
+    background-color: #88a9a0 !important;
+    color: #060606 !important;
+}
+
+.btn-desbloquear {
+    background-color: #9a3452 !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.btn-desbloquear:hover {
+    background-color: #b16680 !important;
+    color: #060606 !important;
+}
+
+.btn-danger {
+    background-color: #9c3535 !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.btn-danger:hover {
+    background-color: #c67474 !important;
+    color: #060606 !important;
+}

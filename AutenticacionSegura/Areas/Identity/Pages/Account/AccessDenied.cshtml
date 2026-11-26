@@ -1,0 +1,21 @@
+@page
+@model AccessDeniedModel
+@{
+    ViewData["Title"] = "Acceso denegado";
+}
+
+<link rel="stylesheet" href="~/css/denegado.css" asp-append-version="true" />
+
+<div class="login-wrapper">
+    <div class="login-card text-center">
+        <h1 class="text-danger">@ViewData["Title"]</h1>
+        <p class="text-danger mb-3">No tienes acceso a este recurso.</p>
+        <hr />
+
+        <div class="d-grid gap-2">
+            <a asp-controller="Home" asp-action="Index" class="btn btn-lg btn-login">
+                Volver al inicio
+            </a>
+        </div>
+    </div>
+</div>

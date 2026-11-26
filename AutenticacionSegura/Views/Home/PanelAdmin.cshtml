@@ -1,0 +1,26 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<link rel="stylesheet" href="~/css/panelAdmin.css" asp-append-version="true" />
+
+<div class="login-wrapper">
+    <div class="login-card">
+        <h1 class="text-center">Panel de Administrador</h1>
+        <p class="text-center mb-3">Solo usuarios con rol Administrador pueden ver esta página.</p>
+        <hr />
+
+        <div class="d-grid gap-2">
+            <a asp-controller="Admin" asp-action="Usuarios" class="btn btn-lg btn-usuarios">
+                Administrar Usuarios
+            </a>
+
+            <form asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="/Identity/Account/Login" method="post">
+                <button type="submit" class="w-100 btn btn-logout">Cerrar sesión</button>
+            </form>
+        </div>
+    </div>
+</div>
+
