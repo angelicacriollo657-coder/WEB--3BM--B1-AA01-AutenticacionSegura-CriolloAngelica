@@ -1,8 +1,20 @@
 @page
 @model ConfirmEmailModel
 @{
-    ViewData["Title"] = "Confirm email";
+    ViewData["Title"] = "Confirmación de correo electrónico";
 }
 
-<h1>@ViewData["Title"]</h1>
-<partial name="_StatusMessage" model="Model.StatusMessage" />
+<link rel="stylesheet" href="~/css/confirmEmail.css" asp-append-version="true" />
+
+<div class="login-wrapper">
+    <div class="login-card text-center">
+        <h1>@ViewData["Title"]</h1>
+        <partial name="_StatusMessage" model="Model.StatusMessage" />
+        <hr />
+        <div class="d-grid gap-2">
+            <a asp-controller="Home" asp-action="Index" class="btn btn-lg btn-login">
+                Volver al inicio
+            </a>
+        </div>
+    </div>
+</div>

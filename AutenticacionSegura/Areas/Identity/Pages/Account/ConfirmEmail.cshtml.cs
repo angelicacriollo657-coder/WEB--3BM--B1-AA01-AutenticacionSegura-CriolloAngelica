@@ -44,7 +44,7 @@ public class ConfirmEmailModel : PageModel
 
         code = Encoding.UTF8.GetString(WebEncoders.Base64UrlDecode(code));
         var result = await _userManager.ConfirmEmailAsync(user, code);
-        StatusMessage = result.Succeeded ? "Thank you for confirming your email." : "Error confirming your email.";
+        StatusMessage = result.Succeeded ? "Gracias por confirmar su correo electrónico." : "Error de confirmación de correo electrónico.";
         return Page();
     }
 }
